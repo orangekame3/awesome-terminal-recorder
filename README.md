@@ -29,6 +29,7 @@ Curated list of outstanding terminal Recorder that make your day brighter!
     - [rewindtty](#rewindtty)
     - [script](#script)
     - [trecs](#trecs)
+    - [tday.com](#tdaycom)
   - [🤝 Contributing](#-contributing)
 
 ---
@@ -137,6 +138,10 @@ _script_, from util-linux, makes a typescript of everything on your terminal ses
 *Terminal session recorder, player (web & terminal) and editor. Features: command navigation, in-player search, annotations, audio, images, Markdown & GIF export.*
 
 [![trecs walkthrough](https://trecs.run/v1/recordings/5bb6689c-164b-4ca6-9057-087560147134/preview.gif)](https://trecs.run/watch/5bb6689c-164b-4ca6-9057-087560147134)
+
+### [tday.com](https://github.com/tday-com/tday-plugins)
+
+*Your coding agent (Claude Code, Cursor or Codex) records a narrated demo video of your CLI: it runs the commands in a recorded terminal, and [tday.com](https://tday.com) adds the voiceover, captions and title cards. A hosted service with a free plan; the agent plugin is MIT.*
 
 ## 🤝 Contributing
 
